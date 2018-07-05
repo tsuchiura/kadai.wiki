@@ -8,5 +8,4 @@ n=3
 ![3ploplot3](https://user-images.githubusercontent.com/39905164/42287703-5f37a030-7ff2-11e8-9a5a-4f289f853c73.png)
 n=4
 ![4ploplot3](https://user-images.githubusercontent.com/39905164/42287706-60623718-7ff2-11e8-81fc-750990273d3d.png)
-n=5
-![ploplot3](https://user-images.githubusercontent.com/39905164/42287711-62a348d2-7ff2-11e8-91cd-17ec98132048.png)
+
