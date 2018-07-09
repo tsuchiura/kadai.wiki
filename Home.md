@@ -7,5 +7,4 @@ n=2
 n=3
 ![3ploplot3](https://user-images.githubusercontent.com/39905164/42287703-5f37a030-7ff2-11e8-9a5a-4f289f853c73.png)
 n=4
-![4ploplot3](https://user-images.githubusercontent.com/39905164/42287706-60623718-7ff2-11e8-81fc-750990273d3d.png)
-
+![4ploplot3](https://user-images.githubusercontent.com/39905164/42287706-60623718-7ff2-11e8-81fc-750990273d3d.png)![20ploplot3](https://user-images.githubusercontent.com/39905164/42438332-ba75d9e8-839a-11e8-8caa-b339a1aedbf2.png)
